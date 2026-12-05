@@ -61,11 +61,11 @@ Publish the website in the given URL.
 <div class="food"><span class="badge veg">VEG</span><img src="images/fries.jpg"><h3>French Fries</h3><p>Crispy golden fries</p><b>₹99</b><button class="add-btn">ADD +</button></div>
 <div clas
 s="food"><span class="badge">SWEET</span><img src="images/brownie.jpg"><h3>Choco Brownie</h3><p>Warm brownie with ice-cream</p><b>₹149</b><but
+                                                                                                                                            
 # OUTPUT:
+                                                                                                                                            
 <img width="1911" height="990" alt="Screenshot 2026-12-05 120812" src="https://github.com/user-attachments/assets/c16140eb-8cb4-45ee-8469-2c7e7560604d" />
 <img width="1902" height="993" alt="Screenshot 2026-12-05 120844" src="https://github.com/user-attachments/assets/2bfe1952-25c5-43ad-9b11-dd7a23a89ad8" />
-
-
                                                                                                                                                      
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
